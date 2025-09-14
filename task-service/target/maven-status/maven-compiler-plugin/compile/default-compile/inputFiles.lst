@@ -1,0 +1,12 @@
+C:\Users\OTI Software\task-management-system\backend\task-service\src\main\java\com\easytask\taskservice\entity\TaskStatus.java
+C:\Users\OTI Software\task-management-system\backend\task-service\src\main\java\com\easytask\taskservice\service\TaskService.java
+C:\Users\OTI Software\task-management-system\backend\task-service\src\main\java\com\easytask\taskservice\config\SwaggerConfig.java
+C:\Users\OTI Software\task-management-system\backend\task-service\src\main\java\com\easytask\taskservice\dto\TaskCreateRequest.java
+C:\Users\OTI Software\task-management-system\backend\task-service\src\main\java\com\easytask\taskservice\entity\TaskPriority.java
+C:\Users\OTI Software\task-management-system\backend\task-service\src\main\java\com\easytask\taskservice\config\SecurityConfig.java
+C:\Users\OTI Software\task-management-system\backend\task-service\src\main\java\com\easytask\taskservice\controller\TaskController.java
+C:\Users\OTI Software\task-management-system\backend\task-service\src\main\java\com\easytask\taskservice\entity\Task.java
+C:\Users\OTI Software\task-management-system\backend\task-service\src\main\java\com\easytask\taskservice\dto\TaskStatsResponse.java
+C:\Users\OTI Software\task-management-system\backend\task-service\src\main\java\com\easytask\taskservice\TaskServiceApplication.java
+C:\Users\OTI Software\task-management-system\backend\task-service\src\main\java\com\easytask\taskservice\repository\TaskRepository.java
+C:\Users\OTI Software\task-management-system\backend\task-service\src\main\java\com\easytask\taskservice\dto\TaskResponse.java

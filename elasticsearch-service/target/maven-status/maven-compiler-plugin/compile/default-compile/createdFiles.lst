@@ -1,0 +1,4 @@
+com\easytask\elasticsearchservice\controller\ElasticsearchController.class
+com\easytask\elasticsearchservice\ElasticsearchServiceApplication.class
+com\easytask\elasticsearchservice\entity\TaskDocument.class
+com\easytask\elasticsearchservice\service\ElasticsearchService.class

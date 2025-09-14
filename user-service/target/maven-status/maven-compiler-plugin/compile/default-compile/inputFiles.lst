@@ -1,0 +1,11 @@
+C:\Users\OTI Software\task-management-system\backend\user-service\src\main\java\com\easytask\userservice\dto\UserCreateRequest.java
+C:\Users\OTI Software\task-management-system\backend\user-service\src\main\java\com\easytask\userservice\UserServiceApplication.java
+C:\Users\OTI Software\task-management-system\backend\user-service\src\main\java\com\easytask\userservice\controller\UserController.java
+C:\Users\OTI Software\task-management-system\backend\user-service\src\main\java\com\easytask\userservice\service\UserService.java
+C:\Users\OTI Software\task-management-system\backend\user-service\src\main\java\com\easytask\userservice\dto\UserResponse.java
+C:\Users\OTI Software\task-management-system\backend\user-service\src\main\java\com\easytask\userservice\repository\UserRepository.java
+C:\Users\OTI Software\task-management-system\backend\user-service\src\main\java\com\easytask\userservice\entity\UserRole.java
+C:\Users\OTI Software\task-management-system\backend\user-service\src\main\java\com\easytask\userservice\config\SwaggerConfig.java
+C:\Users\OTI Software\task-management-system\backend\user-service\src\main\java\com\easytask\userservice\config\CorsConfig.java
+C:\Users\OTI Software\task-management-system\backend\user-service\src\main\java\com\easytask\userservice\entity\User.java
+C:\Users\OTI Software\task-management-system\backend\user-service\src\main\java\com\easytask\userservice\config\SecurityConfig.java

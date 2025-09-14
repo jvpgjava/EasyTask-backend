@@ -1,0 +1,12 @@
+C:\Users\OTI Software\task-management-system\backend\notification-service\src\main\java\com\easytask\notificationservice\entity\NotificationStatus.java
+C:\Users\OTI Software\task-management-system\backend\notification-service\src\main\java\com\easytask\notificationservice\config\SwaggerConfig.java
+C:\Users\OTI Software\task-management-system\backend\notification-service\src\main\java\com\easytask\notificationservice\dto\NotificationCreateRequest.java
+C:\Users\OTI Software\task-management-system\backend\notification-service\src\main\java\com\easytask\notificationservice\entity\NotificationType.java
+C:\Users\OTI Software\task-management-system\backend\notification-service\src\main\java\com\easytask\notificationservice\repository\NotificationRepository.java
+C:\Users\OTI Software\task-management-system\backend\notification-service\src\main\java\com\easytask\notificationservice\config\SecurityConfig.java
+C:\Users\OTI Software\task-management-system\backend\notification-service\src\main\java\com\easytask\notificationservice\controller\NotificationController.java
+C:\Users\OTI Software\task-management-system\backend\notification-service\src\main\java\com\easytask\notificationservice\dto\NotificationResponse.java
+C:\Users\OTI Software\task-management-system\backend\notification-service\src\main\java\com\easytask\notificationservice\config\CorsConfig.java
+C:\Users\OTI Software\task-management-system\backend\notification-service\src\main\java\com\easytask\notificationservice\entity\Notification.java
+C:\Users\OTI Software\task-management-system\backend\notification-service\src\main\java\com\easytask\notificationservice\service\NotificationService.java
+C:\Users\OTI Software\task-management-system\backend\notification-service\src\main\java\com\easytask\notificationservice\NotificationServiceApplication.java

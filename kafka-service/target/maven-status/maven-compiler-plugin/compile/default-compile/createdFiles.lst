@@ -1,0 +1,4 @@
+com\easytask\kafkaservice\KafkaServiceApplication.class
+com\easytask\kafkaservice\controller\KafkaController.class
+com\easytask\kafkaservice\service\KafkaService.class
+com\easytask\kafkaservice\config\KafkaConfig.class
